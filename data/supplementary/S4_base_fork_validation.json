@@ -1,0 +1,66 @@
+{
+  "command": "forge test --json",
+  "working_directory": "adversarial",
+  "base_fork_block": 43701627,
+  "tests_passed": 8,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "results": [
+    {
+      "suite": "test/AuthorizationFork.t.sol:AuthorizationForkTest",
+      "test": "testAuthorizedManagerReachesOperationalBoundary",
+      "label": "Approved-manager operational boundary",
+      "boundary": "Approved manager reaches token-validation logic for a sampled manager-gated call",
+      "status": "Success"
+    },
+    {
+      "suite": "test/AuthorizationFork.t.sol:AuthorizationForkTest",
+      "test": "testFactoryCreatesVaultForApprovedManager",
+      "label": "Approved manager vault creation",
+      "boundary": "Factory creates a vault for a registry-approved manager on the pinned Base fork",
+      "status": "Success"
+    },
+    {
+      "suite": "test/AuthorizationFork.t.sol:AuthorizationForkTest",
+      "test": "testFactoryRejectsDuplicateVaultForOwnerAndPool",
+      "label": "Duplicate vault prevention",
+      "boundary": "Factory rejects a second vault for the same owner-pool pair",
+      "status": "Success"
+    },
+    {
+      "suite": "test/AuthorizationFork.t.sol:AuthorizationForkTest",
+      "test": "testFactoryRejectsUnapprovedManager",
+      "label": "Unapproved manager rejection",
+      "boundary": "Factory rejects vault creation when the requested manager is not approved",
+      "status": "Success"
+    },
+    {
+      "suite": "test/AuthorizationFork.t.sol:AuthorizationForkTest",
+      "test": "testOnlyOwnerMayWithdrawAll",
+      "label": "Owner-only withdrawal entrypoint",
+      "boundary": "Manager and unrelated caller are rejected before withdrawal execution",
+      "status": "Success"
+    },
+    {
+      "suite": "test/AuthorizationFork.t.sol:AuthorizationForkTest",
+      "test": "testOwnerMayWithdrawAllWhenVaultIsEmpty",
+      "label": "Owner withdrawal entrypoint",
+      "boundary": "Owner can enter the withdrawal path for the empty fork-created vault",
+      "status": "Success"
+    },
+    {
+      "suite": "test/AuthorizationFork.t.sol:AuthorizationForkTest",
+      "test": "testRevokedManagerLosesOperationalAuthority",
+      "label": "Revocation boundary",
+      "boundary": "Previously approved manager loses authority after registry revocation",
+      "status": "Success"
+    },
+    {
+      "suite": "test/AuthorizationFork.t.sol:AuthorizationForkTest",
+      "test": "testUnauthorizedAddressIsStoppedBeforeOperationalLogic",
+      "label": "Unauthorized operational rejection",
+      "boundary": "Unauthorized caller is rejected before sampled operational logic",
+      "status": "Success"
+    }
+  ]
+}

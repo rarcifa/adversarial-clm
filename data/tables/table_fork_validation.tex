@@ -1,0 +1,14 @@
+\begin{tabularx}{\columnwidth}{|Y|Y|}
+\hline
+\textbf{Successful Boundary} & \textbf{Fork Check} \\
+\hline
+Approved-manager operational boundary & Approved manager reaches token-validation logic for a sampled manager-gated call \\
+Approved manager vault creation & Factory creates a vault for a registry-approved manager on the pinned Base fork \\
+Duplicate vault prevention & Factory rejects a second vault for the same owner-pool pair \\
+Unapproved manager rejection & Factory rejects vault creation when the requested manager is not approved \\
+Owner-only withdrawal entrypoint & Manager and unrelated caller are rejected before withdrawal execution \\
+Owner withdrawal entrypoint & Owner can enter the withdrawal path for the empty fork-created vault \\
+Revocation boundary & Previously approved manager loses authority after registry revocation \\
+Unauthorized operational rejection & Unauthorized caller is rejected before sampled operational logic \\
+\hline
+\end{tabularx}

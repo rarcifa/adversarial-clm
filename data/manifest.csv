@@ -1,0 +1,17 @@
+label,path,purpose
+S1,data/supplementary/S1_2023_2026_crash_guard_equity_curves.csv,hourly equity curves for all scenario-strategy pairs
+S2,data/supplementary/S2_2023_2026_crash_guard_vs_benchmarks.csv,primary replay outcomes across five scenarios
+S3,data/supplementary/S3_2023_2026_llm_rollout_summary.csv,event-driven bounded LLM rollout summary
+S4,data/supplementary/S4_base_fork_validation.json,Foundry fork authorization-suite results at Base block 43701627
+T_baseline,data/tables/table_allocation_crash_guard_baseline.tex,baseline scenario outcomes table
+T_mev,data/tables/table_allocation_crash_guard_mev_pressure.tex,MEV-pressure scenario outcomes table
+T_gas,data/tables/table_allocation_crash_guard_gas_spike.tex,gas-spike scenario outcomes table
+T_oracle,data/tables/table_allocation_crash_guard_oracle_delay.tex,oracle-delay scenario outcomes table
+T_joint,data/tables/table_allocation_crash_guard_joint_stress.tex,joint-stress scenario outcomes table
+T_llm,data/tables/table_allocation_llm_rollout.tex,bounded LLM rollout summary table
+T_fork,data/tables/table_fork_validation.tex,fork-based contract validation table
+T_combined,data/tables/table_allocation_crash_guard.tex,combined scenario table source
+M_crash,data/supporting/allocation_crash_guard_macros.tex,crash-guard numeric macros
+M_llm,data/supporting/allocation_llm_rollout_macros.tex,LLM rollout numeric macros
+M_fork,data/supporting/fork_macros.tex,fork-suite numeric macros
+P_sha,data/supporting/ARTIFACT_MANIFEST.sha256,SHA256 provenance pins for primary artifacts
